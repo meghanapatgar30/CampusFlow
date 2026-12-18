@@ -1,0 +1,6 @@
+{
+  "name": "CampusFlow – AI-Powered Student Planner",
+  "description": "AI-powered student productivity dashboard for managing assignments, subjects, exam schedules, academic calendars, and personalized Gemini study plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
